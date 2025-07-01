@@ -128,6 +128,7 @@ const Chat = ({
       actionProvider,
       payload: messageObject.payload,
       actions,
+      message: messageObject.message
     };
 
     if (messageObject.widget) {
