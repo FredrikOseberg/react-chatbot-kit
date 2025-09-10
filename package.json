@@ -1,6 +1,6 @@
 {
   "name": "react-chatbot-kit",
-  "version": "2.2.0",
+  "version": "2.2.1",
   "homepage": "https://fredrikoseberg.github.io/react-chatbot-kit-docs/",
   "description": "Fully customizable chatbot kit for react.",
   "main": "build/index.js",
@@ -10,8 +10,8 @@
   },
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "build": "NODE_OPTIONS=--openssl-legacy-provider webpack --mode=production",
-    "build-watch": "NODE_OPTIONS=--openssl-legacy-provider webpack --watch",
+    "build": "webpack --mode=production",
+    "build-watch": "webpack --watch",
     "prepare": "yarn run build"
   },
   "author": {
