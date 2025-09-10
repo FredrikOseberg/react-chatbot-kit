@@ -40,6 +40,7 @@ interface IChatProps {
   parse?: (message: string) => void;
   actions?: object;
   messageContainerRef: React.MutableRefObject<HTMLDivElement>;
+  textArea?: boolean;
 }
 
 const Chat = ({
@@ -60,6 +61,7 @@ const Chat = ({
   messageHistory,
   actions,
   messageContainerRef,
+  textArea,
 }: IChatProps) => {
   const { messages } = state;
 
@@ -303,12 +305,21 @@ const Chat = ({
             className="react-chatbot-kit-chat-input-form"
             onSubmit={handleSubmit}
           >
-            <input
-              className="react-chatbot-kit-chat-input"
-              placeholder={placeholder}
-              value={input}
-              onChange={(e) => setInputValue(e.target.value)}
-            />
+            {textArea ? (
+              <textarea
+                className="react-chatbot-kit-chat-input"
+                placeholder={placeholder}
+                value={input}
+                onChange={(e) => setInputValue(e.target.value)}
+              />
+            ) : (
+              <input
+                className="react-chatbot-kit-chat-input"
+                placeholder={placeholder}
+                value={input}
+                onChange={(e) => setInputValue(e.target.value)}
+              />
+            )}
             <button
               className="react-chatbot-kit-chat-btn-send"
               style={customButtonStyle}
