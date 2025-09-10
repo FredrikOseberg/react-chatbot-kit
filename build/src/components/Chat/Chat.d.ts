@@ -20,6 +20,7 @@ interface IChatProps {
     parse?: (message: string) => void;
     actions?: object;
     messageContainerRef: React.MutableRefObject<HTMLDivElement>;
+    textArea?: boolean;
 }
-declare const Chat: ({ state, setState, widgetRegistry, messageParser, parse, customComponents, actionProvider, botName, customStyles, headerText, customMessages, placeholderText, validator, disableScrollToBottom, messageHistory, actions, messageContainerRef, }: IChatProps) => JSX.Element;
+declare const Chat: ({ state, setState, widgetRegistry, messageParser, parse, customComponents, actionProvider, botName, customStyles, headerText, customMessages, placeholderText, validator, disableScrollToBottom, messageHistory, actions, messageContainerRef, textArea, }: IChatProps) => JSX.Element;
 export default Chat;

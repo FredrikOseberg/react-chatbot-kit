@@ -29,6 +29,7 @@ interface IChatbotProps {
   validator?: (input: string) => Boolean;
   runInitialMessagesWithHistory?: Boolean;
   disableScrollToBottom?: boolean;
+  textArea?: boolean;
 }
 
 const Chatbot = ({
@@ -42,6 +43,7 @@ const Chatbot = ({
   runInitialMessagesWithHistory,
   disableScrollToBottom,
   validator,
+  textArea,
   ...rest
 }: IChatbotProps) => {
   const {
@@ -96,6 +98,7 @@ const Chatbot = ({
         messageHistory={messageHistory}
         disableScrollToBottom={disableScrollToBottom}
         messageContainerRef={messageContainerRef}
+        textArea={textArea}
       />
     );
   } else {
@@ -122,6 +125,7 @@ const Chatbot = ({
             messageHistory={messageHistory}
             disableScrollToBottom={disableScrollToBottom}
             messageContainerRef={messageContainerRef}
+            textArea={textArea}
           />
         </MessageParser>
       </ActionProvider>
